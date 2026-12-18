@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Finalize a contratação do seu site profissional Bacuri Digital por R$ 297 com hospedagem incluída.">
+  <meta name="theme-color" content="#05090c">
+  <title>Checkout — Bacuri Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <header class="checkout-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Voltar para Bacuri Digital">
+        <img src="assets/marca-bacuri.png" alt="Bacuri Digital">
+      </a>
+      <div class="secure-head">
+        <span>🔒</span>
+        <div><strong>Checkout seguro</strong><small>Seus dados protegidos</small></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="checkout-shell">
+      <div class="container grid">
+        <div class="form-column">
+          <div class="progress">
+            <div class="progress-step active"><span>1</span><b>Dados</b></div>
+            <div class="progress-line"></div>
+            <div class="progress-step"><span>2</span><b>Pagamento</b></div>
+            <div class="progress-line"></div>
+            <div class="progress-step"><span>3</span><b>Confirmação</b></div>
+          </div>
+
+          <div class="checkout-card">
+            <div class="card-title">
+              <span class="kicker">FINALIZE SEU PEDIDO</span>
+              <h1>Vamos colocar seu negócio na internet.</h1>
+              <p>Preencha seus dados para iniciar o projeto do seu site profissional.</p>
+            </div>
+
+            <form id="checkoutForm" novalidate>
+              <section class="form-section">
+                <div class="section-head">
+                  <span>01</span>
+                  <div><h2>Seus dados</h2><p>Usaremos essas informações para entrar em contato.</p></div>
+                </div>
+
+                <div class="fields">
+                  <label class="field full">
+                    <span>Nome completo</span>
+                    <input type="text" id="name" name="name" placeholder="Seu nome completo" autocomplete="name" required>
+                  </label>
+
+                  <label class="field">
+                    <span>WhatsApp</span>
+                    <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" autocomplete="tel" required>
+                  </label>
+
+                  <label class="field">
+                    <span>E-mail</span>
+                    <input type="email" id="email" name="email" placeholder="voce@empresa.com" autocomplete="email" required>
+                  </label>
+
+                  <label class="field full">
+                    <span>Nome da empresa / negócio</span>
+                    <input type="text" id="business" name="business" placeholder="Ex.: Barbearia Central" required>
+                  </label>
+
+                  <label class="field">
+                    <span>Segmento</span>
+                    <input type="text" id="segment" name="segment" placeholder="Ex.: Barbearia">
+                  </label>
+
+                  <label class="field">
+                    <span>Já possui domínio?</span>
+                    <select id="domain" name="domain">
+                      <option value="Não">Ainda não</option>
+                      <option value="Sim">Sim, já tenho</option>
+                      <option value="Não sei">Não sei informar</option>
+                    </select>
+                  </label>
+                </div>
+              </section>
+
+              <section class="form-section payment-section">
+                <div class="section-head">
+                  <span>02</span>
+                  <div><h2>Forma de pagamento</h2><p>Escolha como deseja pagar os R$ 297.</p></div>
+                </div>
+
+                <div class="payment-options">
+                  <label class="payment-option selected">
+                    <input type="radio" name="payment" value="Pix" checked>
+                    <div class="payment-icon">◆</div>
+                    <div class="payment-copy">
+                      <strong>Pix</strong>
+                      <small>Confirmação rápida</small>
+                    </div>
+                    <div class="radio-dot"></div>
+                  </label>
+
+                  <label class="payment-option">
+                    <input type="radio" name="payment" value="Cartão">
+                    <div class="payment-icon">▰</div>
+                    <div class="payment-copy">
+                      <strong>Cartão</strong>
+                      <small>Integração com gateway</small>
+                    </div>
+                    <div class="radio-dot"></div>
+                  </label>
+                </div>
+
+                <div class="payment-note">
+                  <strong>Importante:</strong> esta página está pronta visualmente para o checkout. O botão final pode ser conectado ao Mercado Pago, Stripe, Pagar.me, Asaas ou outro gateway.
+                </div>
+              </section>
+
+              <section class="form-section">
+                <div class="section-head">
+                  <span>03</span>
+                  <div><h2>Confirme seu pedido</h2><p>Revise a oferta antes de continuar.</p></div>
+                </div>
+
+                <label class="terms">
+                  <input type="checkbox" id="terms" required>
+                  <span>Confirmo que li os itens inclusos na oferta e desejo prosseguir com a contratação.</span>
+                </label>
+
+                <button class="submit-btn" type="submit">
+                  <span>Finalizar contratação por R$ 297</span>
+                  <b>→</b>
+                </button>
+
+                <div class="microcopy">
+                  🔒 Ambiente protegido · Atendimento Bacuri Digital
+                </div>
+              </section>
+            </form>
+          </div>
+        </div>
+
+        <aside class="summary-column">
+          <div class="summary-card">
+            <div class="summary-logo">
+              <img src="assets/marca-bacuri.png" alt="Bacuri Digital">
+            </div>
+
+            <span class="offer-label">OFERTA SITE PROFISSIONAL</span>
+            <h2>Seu site por R$ 297</h2>
+            <p class="summary-sub">Presença digital profissional com hospedagem incluída.</p>
+
+            <div class="summary-list">
+              <div><span>✓</span><p>Site / landing page profissional</p></div>
+              <div><span>✓</span><p>Design responsivo</p></div>
+              <div><span>✓</span><p>Integração com WhatsApp</p></div>
+              <div><span>✓</span><p>Área de contato</p></div>
+              <div><span>✓</span><p>HTTPS / SSL</p></div>
+              <div><span>✓</span><p>Hospedagem incluída</p></div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="price-row">
+              <span>Total</span>
+              <div><small>R$</small><strong>297</strong></div>
+            </div>
+            <p class="one-time">Pagamento único</p>
+
+            <div class="support-box">
+              <span>💬</span>
+              <div>
+                <strong>Ficou com dúvida?</strong>
+                <p>Fale diretamente com a Bacuri Digital antes de pagar.</p>
+                <a id="supportWhatsApp" href="#" target="_blank" rel="noopener">Abrir WhatsApp →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="security-row">
+            <span>🔒 Pagamento seguro</span>
+            <span>✓ Dados protegidos</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Bacuri Digital</p>
+      <div>
+        <a href="#">Termos</a>
+        <a href="#">Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="checkout.js"></script>
+</body>
+</html>
