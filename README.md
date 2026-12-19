@@ -1,5 +1,8 @@
 # Bacuri Sites
 
+[![Validação CI](https://github.com/domgaga79/bacuri-sites/actions/workflows/web-check.yml/badge.svg)](https://github.com/domgaga79/bacuri-sites/actions/workflows/web-check.yml)
+
+
 Página comercial da Bacuri Digital para apresentação e contratação de serviços de criação de sites.
 
 **Desenvolvimento:** Bacuri Digital — Iuri Abreu Garcia.
@@ -25,3 +28,7 @@ Para avaliar o projeto localmente, utilize um servidor compatível com a tecnolo
 ## Portfólio
 
 [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
+
+## Validação automatizada
+
+Verifica sintaxe JavaScript dos scripts versionados e dos scripts inline em HTML, usando Node.js 22. Não executa JavaScript, não valida layout, imagens ou funcionamento em navegador e não faz deploy. [Acompanhar execução](https://github.com/domgaga79/bacuri-sites/actions/workflows/web-check.yml).
